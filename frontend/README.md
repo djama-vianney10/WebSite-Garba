@@ -174,4 +174,4 @@ MIT
 ## 👨‍💻 Auteur
 
 Garba Choco Team - 2024
-`
+```
